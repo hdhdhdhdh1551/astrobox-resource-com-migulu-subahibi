@@ -204,6 +204,14 @@
     "nsfw": {
       "reason": "本作含成人向剧情文本与性暗示内容。"
     },
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "素晴日导入器（无H版）"
+        }
+      ]
+    }
   }
 }
