@@ -1,214 +1,209 @@
 {
- "item": {
-  "id": "com.migulu.subahibi",
-  "restype": "quick_app",
-  "name": "素晴日",
-  "description": "## 素晴日\n\n素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段，CG导入器补全图库。\n\n### 内容\n\n- 完整剧本与十章流程图\n- 存档/读档、书签、快进\n- 内容屏蔽可跳过成人片段\n- 隐藏立绘开关\n\n### 适配机型\n\n全机型适配，按屏幕形状分包自动匹配：\n\n- 小米手环 9 / 10 / 10 NFC / 11 / 11 NFC\n- 小米手环 9 Pro / 10 Pro\n- 小米 Watch S3 / S4 / S4 41mm / S4 XRing / S5 / S5 41mm\n- Redmi Watch 5 / 5 XRing / 6\n\n### 说明\n\n- 本作含成人向剧情文本与性暗示内容，已开启 NSFW 标记\n- 色情与血腥暴力图片已从包内删除\n- CG 通过 AstroBox 插件页的「素晴日导入器（无H版）」补全，该导入器不含色情图、不含血腥暴力图；先装本游戏，再在插件页安装导入器并打开导入\n- 移植基于流光引擎，问题反馈 QQ 群 590248751",
-  "preview": [
-   "media/preview1.jpg",
-   "media/preview2.jpg",
-   "media/preview3.jpg"
-  ],
-  "icon": "media/icon.png",
-  "cover": "media/cover.jpg",
-  "author": [
-   {
-    "name": "bandbbs_2198485",
-    "bindABAccount": true
-   }
-  ]
- },
- "links": [],
- "downloads": {
-  "xmb9p": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
+  "item": {
+    "id": "com.migulu.subahibi",
+    "restype": "quick_app",
+    "name": "素晴日",
+    "description": "## 素晴日\n\n素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段，CG导入器补全图库。\n\n### 内容\n\n- 完整剧本与十章流程图\n- 存档/读档、书签、快进\n- 内容屏蔽可跳过成人片段\n- 隐藏立绘开关\n\n### 适配机型\n\n全机型适配，按屏幕形状分包自动匹配：\n\n- 小米手环 9 / 10 / 10 NFC / 11 / 11 NFC\n- 小米手环 9 Pro / 10 Pro\n- 小米 Watch S3 / S4 / S4 41mm / S4 XRing / S5 / S5 41mm\n- Redmi Watch 5 / 5 XRing / 6\n\n### 说明\n\n- 本作含成人向剧情文本与性暗示内容，已开启 NSFW 标记\n- 色情与血腥暴力图片已从包内删除\n- CG 通过 AstroBox 插件页的「素晴日导入器（无H版）」补全，该导入器不含色情图、不含血腥暴力图；先装本游戏，再在插件页安装导入器并打开导入\n- 移植基于流光引擎，问题反馈 QQ 群 590248751",
+    "preview": [
+      "media/preview1.jpg",
+      "media/preview2.jpg",
+      "media/preview3.jpg",
+      "media/40591.png",
+      "media/40595.png",
+      "media/40593.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/40594.jpg",
+    "author": [
+      {
+        "name": "bandbbs_2198485",
+        "bindABAccount": true
+      }
+    ]
   },
-  "xmb10p": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
+        }
+      ]
     }
-   ]
   },
-  "xmb9": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmb10": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmb10nfc": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmb11": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmb11nfc": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-capsule.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws3": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws4": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws441": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws4xring": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws5": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmws541": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmrw5": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmrw5xring": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
-  },
-  "xmrw6": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
-   "updatelogs": [
-    {
-     "version": "1.0.5",
-     "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
-    }
-   ]
+  "ext": {
+    "nsfw": {
+      "reason": "本作含成人向剧情文本与性暗示内容。"
+    },
+    "enableAstroBoxCreatorFeatures": true
   }
- },
- "ext": {
-  "nsfw": {
-   "reason": "本作含成人向剧情文本与性暗示内容。"
-  },
-  "enableAstroBoxCreatorFeatures": true,
-  "bundledResources": {
-   "recommended": [
-    {
-     "type": "plugin",
-     "id": "素晴日导入器（无H版）"
-    }
-   ]
-  }
- }
 }
