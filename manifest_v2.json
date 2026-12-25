@@ -24,10 +24,14 @@
  "links": [],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-band.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -35,10 +39,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-band.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-band.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -46,10 +54,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.6",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.6_code7-capsule.rpk",
-   "versionCode": 7,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-capsule.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.6",
      "content": "胶囊屏包体条目大幅减少，安装更快"
@@ -61,10 +73,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.6",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.6_code7-capsule.rpk",
-   "versionCode": 7,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-capsule.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.6",
      "content": "胶囊屏包体条目大幅减少，安装更快"
@@ -76,10 +92,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.6",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.6_code7-capsule.rpk",
-   "versionCode": 7,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-capsule.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.6",
      "content": "胶囊屏包体条目大幅减少，安装更快"
@@ -91,10 +111,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.6",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.6_code7-capsule.rpk",
-   "versionCode": 7,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-capsule.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.6",
      "content": "胶囊屏包体条目大幅减少，安装更快"
@@ -106,10 +130,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.6",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.6_code7-capsule.rpk",
-   "versionCode": 7,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-capsule.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.6",
      "content": "胶囊屏包体条目大幅减少，安装更快"
@@ -121,10 +149,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -132,10 +164,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -143,10 +179,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -154,10 +194,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -165,10 +209,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -176,10 +224,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-round.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-round.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -187,10 +239,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-rw6.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -198,10 +254,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-rw6.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
@@ -209,10 +269,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.5",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.5_code6-rw6.rpk",
-   "versionCode": 6,
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.7_code8-rw6.rpk",
+   "versionCode": 8,
    "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复胶囊屏（手环10等）点开始游戏重启的问题"
+    },
     {
      "version": "1.0.5",
      "content": "首发：素晴日完整移植，十章流程图，存档书签快进，内容屏蔽可跳过成人片段"
