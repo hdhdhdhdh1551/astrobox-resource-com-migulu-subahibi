@@ -24,10 +24,14 @@
  "links": [],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-band.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-band.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -43,10 +47,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-band.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-band.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -62,10 +70,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-capsule.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -85,10 +97,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-capsule.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -108,10 +124,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-capsule.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -131,10 +151,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-capsule.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -154,10 +178,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-capsule.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -177,10 +205,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -196,10 +228,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -215,10 +251,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -234,10 +274,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -253,10 +297,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -272,10 +320,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-round.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -291,10 +343,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-rw6.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -310,10 +366,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-rw6.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -329,10 +389,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.8_code9-rw6.rpk",
-   "versionCode": 9,
+   "version": "1.0.9",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
+   "versionCode": 10,
    "updatelogs": [
+    {
+     "version": "1.0.9",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.8",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
