@@ -24,10 +24,14 @@
  "links": [],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-band.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-band.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -47,10 +51,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-band.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-band.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -70,10 +78,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-capsule.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -97,10 +109,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-capsule.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -124,10 +140,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-capsule.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -151,10 +171,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-capsule.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -178,10 +202,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-capsule.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-capsule.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -205,10 +233,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -228,10 +260,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -251,10 +287,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -274,10 +314,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -297,10 +341,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -320,10 +368,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-round.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-round.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -343,10 +395,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-rw6.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -366,10 +422,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-rw6.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -389,10 +449,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.9",
-   "file_name": "downloads/com.migulu.subahibi.release.1.0.9_code10-rw6.rpk",
-   "versionCode": 10,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.subahibi.release.1.0.10_code11-rw6.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.9",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
